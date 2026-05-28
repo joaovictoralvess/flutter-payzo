@@ -1,0 +1,53 @@
+name: payzo
+
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  mqtt_client: ^10.11.11
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  intl: ^0.20.2
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+  flutter_secure_storage: ^10.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logoInicial.png
+    - assets/logoIcone.png
+
+flutter_native_splash:
+  color: "#0B1120"
+  image: assets/logoInicial.png
+
+  android: true
+  ios: true
+
+  android_12:
+    color: "#0B1120"
+    image: assets/logoInicial.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logoIcone.png"
