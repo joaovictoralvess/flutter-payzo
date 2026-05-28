@@ -1,17 +1,53 @@
-# payzo
+# Flutter Payzo
 
-A new Flutter project.
+Aplicativo feito em Flutter para gerenciamento de créditos remotos integrado com ESP32.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+* Adicionar créditos remotamente
+* Comunicação via MQTT
+* Integração com API
+* Atualização em tempo real
+* Integração com ESP32
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Dart
+* MQTT
+* ESP32
+* JSON
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Como executar
+
+Clone o projeto:
+
+```bash id="a9t0zl"
+git clone https://github.com/joaovictoralvess/flutter-payzo.git
+```
+
+Entre na pasta:
+
+```bash id="4e8v18"
+cd flutter-payzo
+```
+
+Instale as dependências:
+
+```bash id="6tvl6k"
+flutter pub get
+```
+
+Execute:
+
+```bash id="8m3i4n"
+flutter run
+```
+
+## Status
+
+Projeto em desenvolvimento.
+
+## Autor
+
+João Victor
